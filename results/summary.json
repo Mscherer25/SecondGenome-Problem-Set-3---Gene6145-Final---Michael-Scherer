@@ -1,0 +1,16 @@
+{
+  "samples": 200,
+  "patients": 100,
+  "features_initial": 60,
+  "features_retained": 51,
+  "zero_fraction": 0.16000000000000003,
+  "beta_F": 47.755649242112625,
+  "beta_p": 0.0001,
+  "beta_R2": 0.3254092737740333,
+  "discoveries": 12,
+  "TP": 8,
+  "FP": 4,
+  "FN": 0,
+  "sensitivity": 1.0,
+  "empirical_FDP": 0.3333333333333333
+}
