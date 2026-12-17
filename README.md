@@ -1,5 +1,5 @@
-# SecondGenome | Paired 16S remission analysis
-A worked demonstration for the KGI interview problem set. **All data are simulated; no patient data or real bacterial identities are present.** The project begins at the ASV count table; raw-read processing (QIIME 2 / Cutadapt / DADA2 / SILVA) is proposed, not executed.
+# SecondGenome | Paired 16S remission analysis | Michael Scherer
+A worked demonstration for the KGI interview problem set 3. **All data are simulated; no patient data or real bacterial identities are present.** The project begins at the ASV count table; raw-read processing (QIIME 2 / Cutadapt / DADA2 / SILVA) is proposed, not executed.
 
 ## Reproduce on macOS or Linux
 Tested in Linux with Python 3.13.5. macOS installation has not been tested. Install Python 3.13 from python.org if needed, then in Terminal from this directory:
